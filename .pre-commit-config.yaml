@@ -1,0 +1,24 @@
+repos:
+
+  - repo: https://github.com/commitizen-tools/commitizen
+    rev: v4.9.1
+    hooks:
+      - id: commitizen
+      - id: commitizen-branch
+        stages:
+          - pre-push
+
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.14.4
+    hooks:
+
+      - id: ruff
+        args: [--output-format, grouped]
+        stages: [pre-push]
+
+
+      - id: ruff-format
+        args: [--check]
+        stages: [pre-push]
+

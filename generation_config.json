@@ -1,0 +1,14 @@
+{
+  "text_detector_name": "opencv_east",
+  "text_detector_config": {
+            "model_path": "D:\\OneDrive - Quadratic Insights Pvt Ltd\\Desktop\\IDRS-API\\idrs-docprep-api\\frozen_east_text_detection.pb"
+        },
+  "enabled_extractors": ["blur", "contrast", "text_density", "geometric", "polygon"],
+  "extractor_configs": {
+    "blur": {"threshold": 100},
+    "contrast": {"method": "michelson"}
+  },
+  "use_parallel_processing": true,
+  "max_workers": 4,
+  "log_level": "INFO"
+}
